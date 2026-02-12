@@ -1,0 +1,50 @@
+<!-- ...existing code... -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Basic HTML Page</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to My Basic HTML Page</h1>
+    </header>
+    <main>
+        <p>This is a simple HTML page to demonstrate the structure of a basic web project.</p>
+
+        <!-- Video element for model input -->
+      <section id="video-section">
+            <h2>Video</h2>
+            <!-- Video optimizado para mostrar el stream de la cámara (incluye fallback para navegadores) -->
+            <video id="video"
+                   width="640"
+                   height="480"
+                   autoplay
+                   playsinline
+                   webkit-playsinline
+                   muted
+                   style="width:100%; max-width:640px; height:auto; background:#000; object-fit:cover;">
+                Tu navegador no soporta el elemento <code>video</code>.
+            </video>
+            <div>
+                <button id="start-camera">Iniciar cámara</button>
+                <button id="stop-camera">Detener cámara</button>
+            </div>
+        </section>
+<!-- ...existing code... -->
+
+    </main>
+   <footer>
+        <p>&copy; 2023 My Basic HTML Page</p>
+    </footer>
+
+    <!-- TFJS y modelo MobileNet (CDN) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.14.0/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet@2.1.0/dist/mobilenet.min.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
+<!-- ...exis
