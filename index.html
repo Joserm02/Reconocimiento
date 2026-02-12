@@ -17,7 +17,6 @@
         <!-- Video element for model input -->
       <section id="video-section">
             <h2>Video</h2>
-            <!-- Video optimizado para mostrar el stream de la cámara (incluye fallback para navegadores) -->
             <video id="video"
                    width="640"
                    height="480"
@@ -31,6 +30,14 @@
             <div>
                 <button id="start-camera">Iniciar cámara</button>
                 <button id="stop-camera">Detener cámara</button>
+            </div>
+        </section>
+
+        <!-- Sección de resultados / predicciones -->
+        <section id="results-section">
+            <h2>Resultados del modelo (MobileNet)</h2>
+            <div id="results" aria-live="polite">
+                <ul id="predictions"></ul>
             </div>
         </section>
 <!-- ...existing code... -->
